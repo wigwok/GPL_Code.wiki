@@ -9,7 +9,7 @@ can't do something with it -- and that kind of
 defeats the purpose of doing anything at all.
 
 So although this says it is GPL, what ever is posted
-to this repo is merely a convenience with regaurd to 
+to this repo is merely a convenience with regard to 
 its distribution among various hosts that may be used
 to update the code.  It is kind of absurd to think
 that code posted publicly on the internet is anything
